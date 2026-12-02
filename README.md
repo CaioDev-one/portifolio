@@ -102,3 +102,4 @@ Os controles de acessibilidade, a preferência por redução de movimento e a po
 - Abrir pastas e workspaces no VS Code: https://code.visualstudio.com/docs/editing/workspaces/workspaces
 - Tarefas do VS Code: https://code.visualstudio.com/docs/debugtest/tasks
 - Node.js: https://nodejs.org/
+# portifolio
