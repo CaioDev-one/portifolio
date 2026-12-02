@@ -1,6 +1,6 @@
-# Portfólio de Caio Cabral — projeto para VS Code
+# Portfólio de Caio Cabral
 
-Esta é uma cópia editável do portfólio preto e azul, feita com **HTML, CSS e JavaScript**. Os arquivos do site ficam na pasta principal para você encontrá-los facilmente. Não há etapa de build nem dependências JavaScript externas.
+portfólio, feita com **HTML, CSS e JavaScript**. Os arquivos do site ficam na pasta principal para você encontrá-los facilmente. Não há etapa de build nem dependências JavaScript externas.
 
 ## 1. Abrir e editar
 
