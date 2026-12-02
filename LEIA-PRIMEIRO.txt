@@ -1,0 +1,19 @@
+PORTFÓLIO EDITÁVEL — CAIO CABRAL
+
+1. Extraia este ZIP inteiro.
+2. No VS Code, escolha Arquivo > Abrir Pasta e selecione portfolio-caio-cabral-vscode.
+   Você também pode abrir o arquivo portfolio-caio-cabral.code-workspace no VS Code.
+3. Abra index.html para editar os textos ou styles.css para editar cores e layout.
+
+PARA VISUALIZAR NO NAVEGADOR
+Com Node.js instalado, abra o terminal do VS Code nessa pasta e execute:
+
+npm run dev
+
+Depois abra http://127.0.0.1:5173 no navegador.
+Salve suas alterações e atualize a página para ver o resultado.
+Não precisa executar npm install nem instalar extensões.
+Para encerrar o servidor, pressione Ctrl+C no terminal.
+
+O README.md explica onde editar cada parte e como iniciar pela tarefa do VS Code.
+O ZIP é apenas a embalagem da pasta; todos os arquivos do site são editáveis.

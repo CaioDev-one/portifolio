@@ -1,0 +1,11 @@
+{
+  "name": "portfolio-caio-cabral",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Portfólio editável de Caio Cabral em HTML, CSS e JavaScript.",
+  "type": "module",
+  "scripts": {
+    "dev": "node dev-server.mjs",
+    "start": "node dev-server.mjs"
+  }
+}
